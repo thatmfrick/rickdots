@@ -21,8 +21,8 @@ require("mason-tool-installer").setup({
         "html-lsp",
         "bash-language-server",
         "pyright",
-        "ast-grep",
-        "marksman",
+        "clangd",
+        "clang-tidy",
     },
 
     auto_update = true,

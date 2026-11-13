@@ -24,10 +24,11 @@ nmcli d wifi connect <BSSID aka NET MAC> --ask
 ```
 
 - After connectiong if `ping` shows lags than check:
-> iw dev wlan0 get power_save
+- `iw dev` -> for device name 
+- `iw dev <device found> get power_save`
 
 - If setted to on, fix it by running:
-> `sudoedit /etc/NetworkManager/NetworkManager.conf`
+- `sudoedit /etc/NetworkManager/NetworkManager.conf`
 - Add those lines:
 
 ```bash

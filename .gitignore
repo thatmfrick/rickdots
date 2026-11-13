@@ -1,4 +1,12 @@
+#Neovim
 .config/nvim/nvim-pack-lock.json
+
+#Yazi
+.config/yazi/flavors/
+.config/yazi/plugins/
+.config/yazi/package.toml
+
+#Tmux
 .config/tmux/plugins/tmux-pain-control
 .config/tmux/plugins/tmux-sensible
 .config/tmux/plugins/tmux-yank

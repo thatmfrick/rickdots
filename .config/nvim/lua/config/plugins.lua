@@ -16,12 +16,12 @@ vim.pack.add({
 
     --cmp
     "https://github.com/saghen/blink.lib",
-    "https://github.com/saghen/blink.cmp",
+    { src = 'https://github.com/Saghen/blink.cmp',          version = 'v1.10.2' },
 
     -- color schemes
-    "https://github.com/rebelot/kanagawa.nvim",
-    "https://github.com/ember-theme/nvim",
-    "https://github.com/ellisonleao/gruvbox.nvim",
+    -- "https://github.com/webhooked/kanso.nvim",
+    -- "https://github.com/rebelot/kanagawa.nvim",
+    { src = "https://github.com/thesimonho/kanagawa-paper", version = "neovim" },
 
     -- ui
     "https://github.com/nvim-lualine/lualine.nvim",

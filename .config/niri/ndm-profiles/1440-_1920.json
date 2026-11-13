@@ -1,0 +1,34 @@
+{
+  "name": "1440-|1920",
+  "version": 2,
+  "connector_key": [
+    "PNP(GWD):ARZOPA:0x68610208",
+    "Shenzhen KTC Technology Group:H27T6:0000000000000"
+  ],
+  "outputs": {
+    "DP-2": {
+      "enabled": true,
+      "mode": "1920x1080@144.000",
+      "scale": 1.25,
+      "transform": "270",
+      "vrr": true,
+      "position": {
+        "x": 2560,
+        "y": 0
+      },
+      "display_type": "extend"
+    },
+    "DP-1": {
+      "enabled": true,
+      "mode": "2560x1440@220.001",
+      "scale": 1.0,
+      "transform": "Normal",
+      "vrr": true,
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "display_type": "extend"
+    }
+  }
+}

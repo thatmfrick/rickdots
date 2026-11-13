@@ -1,7 +1,9 @@
-[plugin]
-deps = []
+[[plugin.deps]]
+use = "yazi-rs/plugins:full-border"
+rev = "896fa5a"
+hash = "17ebde15c4349f90aedbc45984b98db2"
 
 [[flavor.deps]]
-use = "marcosvnmelo/kanagawa-dragon"
-rev = "b433f4a"
-hash = "b967c24a30350b1c5cd3a2ad5a7732e7"
+use = "melindachang/kanagawa-paper"
+rev = "bcd0298"
+hash = "3ef6aa5f92e3c029760c292dc3b80783"

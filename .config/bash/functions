@@ -56,3 +56,9 @@ tmux_f() {
         done
     fi
 }
+
+# package update
+syu() {
+    sudo pacman -Syyu --noconfirm
+    flatpak update -y
+}
