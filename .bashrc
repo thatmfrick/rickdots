@@ -15,6 +15,7 @@ export PROMPT_COMMAND="history -a; history -c; history -r; $PROMPT_COMMAND"
 # export DISPLAY=:0
 export EDITOR=nvim
 export EZA_CONFIG_DIR="$HOME/.config/eza"
+export FZF_DEFAULT_OPTS_FILE=~/.fzfrc
 
 unset LS_COLORS EZA_COLORS
 

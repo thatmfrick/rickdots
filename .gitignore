@@ -7,7 +7,4 @@
 .config/yazi/package.toml
 
 #Tmux
-.config/tmux/plugins/tmux-pain-control
-.config/tmux/plugins/tmux-sensible
-.config/tmux/plugins/tmux-yank
-.config/tmux/plugins/vim-tmux-navigator
+.config/tmux/plugins/

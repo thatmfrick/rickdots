@@ -1,0 +1,15 @@
+#!/usr/bin/env bash
+
+cd "$HOME" || exit
+
+pkg update && pkg upgrade
+
+termux-setup-storage
+
+pkg install git stow neovim ncurses-utils eza fzf tmux \
+    npm inotify-tools make cmake gdb x11-repo termux-x11
+
+git clone https://github.com/thatmfrick/rickdots
+cd rickdots && stow .
+
+exit

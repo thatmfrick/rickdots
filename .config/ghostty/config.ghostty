@@ -11,5 +11,9 @@ cursor-style = block
 shell-integration-features = no-cursor
 link-previews = true
 window-decoration = false
-custom-shader = ./ghostty-shaders/bloom.glsl
+
+#CURSOR SHADER
 custom-shader = ./ghostty-shaders/cursor_blaze.glsl
+
+#OTHER SHADER
+custom-shader = ./ghostty-shaders/auto-tracking-spotlight

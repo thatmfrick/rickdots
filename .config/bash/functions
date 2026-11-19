@@ -58,7 +58,16 @@ tmux_f() {
 }
 
 # package update
-syu() {
+arch_u() {
     sudo pacman -Syyu --noconfirm
-    flatpak update -y
+    sudo flatpak update -y
+}
+
+# clean orphans packages, and cache
+arch_c() {
+    sudo pacman -Rns $(pacman -Qdtq) > /dev/null 2>&1
+    sudo paccache -r > /dev/null 2>&1
+    paru -Sc --noconfirm > /dev/null 2>&1
+    sudo pacman -Sc --noconfirm > /dev/null 2>&1
+    echo 'Cleaning finished'
 }

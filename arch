@@ -17,7 +17,7 @@ essential_setup() {
         chafa networkmanager toilet docker docker-compose \
         openssh ethtool iw arp-scan nmap wireshark-cli wireshark-qt \
         tcpdump traceroute zip xorg-xauth wpa_supplicant bc tinyxxd \
-        evince wlroots0.20 libxkbcommon wayland scdoc meson
+        evince wlroots0.20 libxkbcommon wayland scdoc meson pacman-contrib
 
     paru -S --needed --noconfirm niri-display-manager qrc
     flatpak install flathub org.gnome.Characters
