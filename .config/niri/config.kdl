@@ -636,3 +636,11 @@ binds {
 }
 
 spawn-at-startup "noctalia"
+
+
+
+
+
+
+
+include "noctalia.kdl"

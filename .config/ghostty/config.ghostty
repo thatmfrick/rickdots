@@ -1,10 +1,9 @@
-theme = kanagawa-paper-ink
 
 font-family = "CaskaydiaCove Nerd Font"
 font-style = bold
 font-size = 14
 gtk-titlebar = false
-background-opacity= 0.9
+background-opacity= 0.90
 background = 000000
 cursor-opacity = 0.5
 cursor-style = block
@@ -14,6 +13,4 @@ window-decoration = false
 
 #CURSOR SHADER
 custom-shader = ./ghostty-shaders/cursor_blaze.glsl
-
-#OTHER SHADER
-custom-shader = ./ghostty-shaders/auto-tracking-spotlight
+theme = noctalia

@@ -23,6 +23,7 @@ require("mason-tool-installer").setup({
         "pyright",
         "clangd",
         "clang-tidy",
+        "yaml-language-server",
     },
 
     auto_update = true,

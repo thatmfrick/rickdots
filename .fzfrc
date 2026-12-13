@@ -12,5 +12,5 @@
 --color=marker:#7AA89F,prompt:#c4746e,spinner:#658594
 
 --style full 
---preview 'fzf-preview.sh {}' 
+--preview 'bat --color=always {}' --preview-window '~3'
 --bind 'focus:transform-header:file --brief {}'

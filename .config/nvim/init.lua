@@ -4,7 +4,7 @@ require("config.keymaps")
 require("config.plugins")
 
 --ui
-require("plugins.ui.colorschemes.kanagawa_paper")
+require("plugins.ui.colorschemes.kanso")
 require("plugins.ui.noice")
 require("mini.icons").setup()
 MiniIcons.mock_nvim_web_devicons()

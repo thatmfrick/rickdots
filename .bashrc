@@ -47,6 +47,3 @@ tmux_f
 # }
 #
 # silence_autocd
-
-# Created by `pipx` on 2026-06-09 22:03:05
-export PATH="$PATH:/home/rick/.local/bin"

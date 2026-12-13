@@ -40,22 +40,15 @@
             "text": "uname -r | cut -d'-' -f1",
             "format": "{#93}{result}"
         },
-        {
-            "key": "{#37}│ {#94}󰅐  {#97}uptime {#keys}{#37}│",
-            "type": "uptime",
-            "format": "{#94}{2}h {#94}{3}m"
-        },
-
         {        
             "key": "{#37}│ {#95}  {#97}shell  {#keys}{#37}│",
             "type": "shell",
             "format": "{#95}{6}"
         },
-
         {
-            "key": "{#37}│ {#96}󰏔  {#97}wm     {#keys}{#37}│",
-            "type": "wm",
-            "format": "{#96}{1}"
+            "key": "{#37}│ {#94}  {#97}uptime {#keys}{#37}│",
+            "type": "uptime",
+            "format": "{#94}{2}h {#94}{3}m"
         },
         {
             "key": "{#37}├───────────┤",

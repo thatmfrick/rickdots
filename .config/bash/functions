@@ -1,14 +1,12 @@
 #ls + tree
 lst() {
-    local depth="$1" arg="$2"
-    if [[ -z $depth ]]; then
-        depth=1
+    local depth="${1:-1}" extra=("${@:2}")
+    local -a path="${3:-.}"
+    if [[ "$depth" == "--help" ]]; then
+        echo -e "lst <depth> <options> <path>\nDefault to 1 ... cwd"
+        return
     fi
-
-    if [[ -z "$arg" ]]; then
-        arg='.'
-    fi
-    eza -1 --icons=auto -T -L "$depth" "$arg"
+    eza -1 --icons=auto -T -L "$depth" "${extra[@]}" "$path"
 }
 
 #yazi
@@ -21,6 +19,14 @@ y() {
         builtin cd -- "$cwd" || echo "cd failed" >&2
     fi
     command rm -f -- "$tmp"
+}
+
+colors() {
+	local i
+	for i in {0..255}; do
+		printf '\e[38;5;%dmcolor %d\n' "$i" "$i"
+	done
+	printf '\e[0m'
 }
 
 #tmux session attach
